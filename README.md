@@ -83,15 +83,6 @@ print(guess.states)   // [.absent, .present, .absent, .present, .absent]
 print(game.status)    // .playing
 ```
 
-## Próximos passos
-
-- [ ] Dicionário de palpites válidos, para recusar palavras que não existem.
-- [ ] Teclado na tela mostrando as letras já usadas.
-- [ ] Palavra do dia, igual para todos os jogadores.
-- [ ] Mensagens do jogo com acentuação.
-- [ ] Compartilhar o resultado em emojis (🟩🟨⬜).
-- [ ] Mais palavras na lista de respostas.
-
 ## Contribuindo
 
 Issues e pull requests são bem-vindos. Antes de abrir um PR, rode `swift test` e inclua testes para o que você alterou.
